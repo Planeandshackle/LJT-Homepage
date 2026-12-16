@@ -1,1 +1,2 @@
-comment_with_url     : # see "https://user.github.io"
+a: "abc://[def]"
+b: "abc//[def]"
