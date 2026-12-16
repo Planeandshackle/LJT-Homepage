@@ -1,5 +1,0 @@
-# test yaml with anchor
-name                     : &name "Junteng Liu"
-description              : &description "Junteng Liu's academic homepage"
-twitter:
-  username               : &twitter "junteng88716710"
